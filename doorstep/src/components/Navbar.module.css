@@ -1,0 +1,157 @@
+.heroSection {
+  background: url("https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/hero/bg-with-grid.png")
+    center/cover no-repeat;
+  padding: 2rem 5%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+.navBtn {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.navBtn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Hero content */
+.heroContent {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.leftContent {
+  flex: 1;
+  max-width: 600px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 1rem 0;
+}
+
+.title span {
+  color: #2563eb;
+}
+
+.desc {
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.primaryBtn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background-color: #1e40af;
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondaryBtn:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Testimonials */
+.testimonial {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.testimonial img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.testimonial p {
+  color: #334155;
+  font-weight: 500;
+}
+
+/* Right Side Image */
+.rightContent img {
+  width:500px;
+  max-width: 100%;
+  height: auto;
+  background: transparent;
+  mix-blend-mode: multiply;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heroContent {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .rightContent img {
+    width: 350px;
+  }
+}

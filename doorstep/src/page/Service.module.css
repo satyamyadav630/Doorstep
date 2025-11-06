@@ -1,0 +1,15 @@
+.servicesScroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  scroll-behavior: smooth;
+}
+
+.servicesScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.active {
+  cursor: grabbing;
+  user-select: none;
+}
